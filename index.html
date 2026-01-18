@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Elizandro José</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .hero-section { background: linear-gradient(135deg, #0d6efd, #0dcaf0); color: white; padding: 100px 0; }
+        .tech-icon { font-size: 3rem; margin: 15px; color: #495057; transition: transform 0.3s; }
+        .tech-icon:hover { transform: scale(1.1); color: #0d6efd; }
+        .project-card { transition: transform 0.3s; height: 100%; border: none; shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Elizandro José</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Tecnologias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <img src="https://github.com/Elizajose.png" alt="Foto Elizandro" class="rounded-circle border border-4 border-white mb-4" width="150">
+            <h1 class="display-4 fw-bold">Elizandro José</h1>
+            <p class="lead mb-4">Especialista em Análise de Dados | Desenvolvedor Full Stack</p>
+            <p class="mb-4">Transformando dados complexos e processos manuais em soluções automatizadas.</p>
+            <a href="#projetos" class="btn btn-light btn-lg fw-bold me-2"><i class="fas fa-code"></i> Ver Projetos</a>
+            <a href="#contato" class="btn btn-outline-light btn-lg fw-bold"><i class="fas fa-envelope"></i> Contato</a>
+        </div>
+    </header>
+
+    <section id="sobre" class="py-5">
+        <div class="container text-center" style="max-width: 800px;">
+            <h2 class="fw-bold mb-4">Sobre Mim</h2>
+            <p class="text-muted fs-5">
+                Sou graduado em Sistemas para Internet e apaixonado por criar soluções que funcionam. 
+                Meu foco é unir o poder da <strong>Análise de Dados</strong> com a eficiência da <strong>Automação</strong>. 
+                Atualmente, desenvolvo aplicações web robustas e ferramentas desktop para otimização de processos.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Projetos em Destaque</h2>
+            <div class="row g-4">
+                
+                <div class="col-md-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="fas fa-recycle text-success"></i> ReciclaTech</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Web App (Java & Spring)</h6>
+                            <p class="card-text">Plataforma web completa para gestão de serviços de reciclagem. Inclui geração automática de recibos e controle de materiais.</p>
+                            <span class="badge bg-warning text-dark">Java</span>
+                            <span class="badge bg-primary">Spring Boot</span>
+                            <span class="badge bg-secondary">MySQL</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="https://github.com/Elizajose/SEU_REPO_AQUI" class="btn btn-outline-primary w-100 btn-sm">Ver no GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="fas fa-robot text-primary"></i> File Automator</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Desktop App (Python)</h6>
+                            <p class="card-text">Ferramenta desktop para automação de gestão de arquivos, comparação e organização de dados em lote. Foco em produtividade.</p>
+                            <span class="badge bg-info text-dark">Python</span>
+                            <span class="badge bg-dark">CustomTkinter</span>
+                            <span class="badge bg-secondary">Automação</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="https://github.com/Elizajose/SEU_REPO_AQUI" class="btn btn-outline-primary w-100 btn-sm">Ver no GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card project-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold"><i class="fas fa-chart-line text-danger"></i> Data Science Lab</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Análise Estatística (R)</h6>
+                            <p class="card-text">Scripts complexos em R para análise de cinética e modelos estatísticos. Aplicado em projetos acadêmicos de nível de mestrado.</p>
+                            <span class="badge bg-primary">R Language</span>
+                            <span class="badge bg-secondary">RStudio</span>
+                            <span class="badge bg-info text-dark">Estatística</span>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="https://github.com/Elizajose/SEU_REPO_AQUI" class="btn btn-outline-primary w-100 btn-sm">Ver no GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-5 text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-5">Arsenal Tecnológico</h2>
+            
+            <div class="d-flex justify-content-center flex-wrap">
+                <i class="devicon-java-plain tech-icon" title="Java"></i>
+                <i class="devicon-python-plain tech-icon" title="Python"></i>
+                <i class="devicon-r-original tech-icon" title="R Language"></i>
+                <i class="devicon-javascript-plain tech-icon" title="JavaScript"></i>
+                <i class="devicon-bootstrap-plain tech-icon" title="Bootstrap"></i>
+                <i class="devicon-mysql-plain tech-icon" title="MySQL"></i>
+            </div>
+            
+            <div class="mt-4">
+                <p class="text-muted">Ferramentas de Produtividade:</p>
+                <i class="devicon-intellij-plain tech-icon fs-2" title="IntelliJ IDEA"></i>
+                <i class="devicon-pycharm-plain tech-icon fs-2" title="PyCharm"></i>
+                <i class="devicon-git-plain tech-icon fs-2" title="Git"></i>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-3">Vamos construir algo incrível juntos?</p>
+            <div class="mb-3">
+                <a href="mailto:elizandrojose@gmail.com" class="text-white mx-2 fs-4"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Elizajose" class="text-white mx-2 fs-4"><i class="fab fa-github"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="small text-muted">&copy; 2026 Elizandro José. Feito com Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</body>
+</html>
